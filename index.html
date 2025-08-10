@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Allie Stauffer · Portfolio — Coming Soon</title>
+  <meta name="description" content="A retro-tinged web dev portfolio is on the way. Stay tuned!" />
+  <link rel="stylesheet" href="styles/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Ccircle cx='128' cy='128' r='120' fill='%23000'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='120' fill='%23fff' font-family='Arial'%3EAS%3C/text%3E%3C/svg%3E">
+  <meta property="og:title" content="Allie Stauffer · Portfolio — Coming Soon">
+  <meta property="og:description" content="A retro-tinged web dev portfolio is on the way. Stay tuned!">
+  <meta property="og:image" content="images/hero-placeholder.png">
+  <meta name="theme-color" content="#111111">
+  <style>
+    /* Hide the placeholder warning if the real image is present */
+    .placeholder-warning { display: none; }
+  </style>
+</head>
+<body>
+  <main class="wrapper">
+    <article class="card">
+      <div class="hero">
+        <img src="images/hero-placeholder.png" alt="Abstract teaser image for portfolio launch" />
+        <span class="badge">Portfolio v1.0 · Soon</span>
+      </div>
+      <div class="content">
+        <span class="kicker">Coming soon</span>
+        <h1 class="h1 pulse">A fresh, retro-tinged web dev portfolio is on its way.</h1>
+        <p class="p">I’m putting the finishing touches on projects featuring responsive layouts, Bootstrap builds, and clean, accessible HTML/CSS/JS. Check back shortly for the full showcase.</p>
+        
+        <div class="row">
+          <div class="meta">
+            <span>👩‍💻 Built by Allie</span>
+            <span>📍 North Bay, Ontario</span>
+            <span>🗓️ Launch window: Fall 2025</span>
+          </div>
+          <a class="cta" href="mailto:staufrecs@gmail.com?subject=Portfolio%20Heads%20Up" aria-label="Email Allie for launch notification">
+            Get launch notice →
+          </a>
+        </div>
+
+        <div class="footer">
+          <span>© <span id="year"></span> Allie Stauffer</span>
+          <span>Follow along on GitHub Pages + InfinityFree</span>
+        </div>
+      </div>
+    </article>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
